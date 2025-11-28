@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="to-do.css">
+</head>
+<body>
+
+    <div class="container">
+       
+        <h1><i class="fa-solid fa-list-check"></i> My TO-DO List</h1>
+
+      
+        <div class="todo-container">
+            <div class="input-group">
+                <label for="task-input"><i class="fas fa-pencil-alt"></i> Task</label>
+                <input type="text" id="task-input" placeholder="Add a new Task...">
+            </div>
+
+            <div class="input-group">
+                <label for="date-input"><i class="fas fa-calendar-alt"></i> Date</label>
+                <input type="date" id="date-input">
+            </div>
+
+            <div class="input-group">
+                <label for="time-input"><i class="fas fa-clock"></i> Time</label>
+                <input type="time" id="time-input">
+            </div>
+
+            <button id="add-task-button"><i class="fas fa-plus"></i> ADD Task</button>
+        </div>
+
+        <ul class="task-list"></ul>
+    </div>
+
+    <script src="to-do.js"></script>
+
+</body>
+</html>
